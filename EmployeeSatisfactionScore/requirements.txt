@@ -1,0 +1,8 @@
+flask
+flask-wtf
+wtforms
+scikit-learn
+xgboost
+numpy
+pandas
+gunicorn
